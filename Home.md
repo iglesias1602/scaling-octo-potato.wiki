@@ -9,6 +9,7 @@
 ## Schéma dans Eagle:
 TBA
 ## Etat d'avancement du projet:
+
 	-La simulation et la programmation démontrent le minimum requis pour le fonctionnement de base du projet, comprenant:
 		-La mesure d'une distance grâce au senseur de distance HC-SR04
 		-L'utilisation de cette distance par le programme et son affichage sur deux afficheurs 7 segments
