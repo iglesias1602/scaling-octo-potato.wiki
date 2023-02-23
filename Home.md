@@ -6,8 +6,8 @@
 ## Répartition du travail:
 	A l'heure actuelle une partie du groupe s'est concentré sur la programmation, afin de déterminer l'utilité d'électronique supplémentaire au microcontrôleur.
 
-## Shéma dans Eagle:
-	TBA
+## Schéma dans Eagle:
+TBA
 ## Etat d'avancement du projet:
 	-La simulation et la programmation démontrent le minimum requis pour le fonctionnement de base du projet, comprenant:
 		-La mesure d'une distance grâce au senseur de distance HC-SR04
