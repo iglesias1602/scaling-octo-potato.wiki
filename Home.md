@@ -11,12 +11,19 @@ TBA
 ## Etat d'avancement du projet:
 
 -La simulation et la programmation démontrent le minimum requis pour le fonctionnement de base du projet, comprenant:
+
 	-La mesure d'une distance grâce au senseur de distance HC-SR04
+
 	-L'utilisation de cette distance par le programme et son affichage sur deux afficheurs 7 segments
+
 	-Le contrôle de deux leds en fonction de la distance mesurée
+
 	-La possibilité de modifier la distance de seuil grâce à une interface graphique
+
 -Les éléments non considérés par la simulation sont:
+
 	-La nécessité de mettre une résistance à chaque pin des afficheurs
+
 	-le pont diviseur de tension 5V-3.3V pour le HC-SR04
 
 -L'établissement du schéma électronique sur Eagle n'est pas encore officiellement commencé
