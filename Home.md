@@ -2,7 +2,7 @@
 
 ## Groupe et membres
 
-** Groupe n°2 **
+**Groupe n°2**
 
 * IGLESIAS GARCIA Carlos Antonio
 * MAES Simon
