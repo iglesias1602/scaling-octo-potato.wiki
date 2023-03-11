@@ -4,11 +4,11 @@
 
 Groupe 2 
 
-IGLESIAS GARCIA Carlos Antonio
-MAES Simon
-MOENS PENNEWAERT Antoine
-PIRONET Lucas
-SAUCEZ Désiré
+* IGLESIAS GARCIA Carlos Antonio
+* MAES Simon
+* MOENS PENNEWAERT Antoine
+* PIRONET Lucas
+* SAUCEZ Désiré
 
 ## Objectifs du projet:
 L'objectif principal de ce projet est la création d'un circuit imprimé permettant de mesurer et afficher une distance et de contrôler des leds en fonction de la distance mesurée, laquelle peut être modifiée grâce à une interface graphique. Ce projet sera réalisé à l'aide d'un microcontrôleur Raspberry pi pico programmé en micro python.
