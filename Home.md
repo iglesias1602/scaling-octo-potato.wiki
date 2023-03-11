@@ -60,6 +60,8 @@ La programmation du microcontroleur s'est faite en ayant comme objectif de pouvo
 
 ![image](https://user-images.githubusercontent.com/93054207/224496357-7b08beee-a7be-4131-bdee-a9c133370f78.png)
 
+[Lien su code](https://github.com/iglesias1602/scaling-octo-potato/blob/e97d95165850db136a31b570d5682745259578eb/code_pico.mpy)
+
 
 ## Aperçu de l'interface graphique
 
