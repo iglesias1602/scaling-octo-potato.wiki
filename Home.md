@@ -32,3 +32,5 @@ La programmation du microcontroleur s'est faite en ayant comme objectif de pouvo
 
 
 ## Etat de la simulation
+
+![image](https://user-images.githubusercontent.com/93054207/224496357-7b08beee-a7be-4131-bdee-a9c133370f78.png)
