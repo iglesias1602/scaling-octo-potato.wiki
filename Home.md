@@ -66,5 +66,5 @@ La programmation du microcontroleur s'est faite en ayant comme objectif de pouvo
 ## Aperçu de l'interface graphique
 
 
-![image](https://user-images.githubusercontent.com/93054207/224504478-8b42ee81-5cc6-4c21-9b5f-9af90e0961a0.png)
+![gif](https://user-images.githubusercontent.com/92795126/219708763-d95c829b-2dfa-490d-b9af-1fa8079ecec7.gif)
 
