@@ -29,3 +29,6 @@ TBA
 -L'établissement du schéma électronique sur Eagle n'est pas encore officiellement commencé
 ## Choix de l'électronique et programmation:
 La programmation du microcontroleur s'est faite en ayant comme objectif de pouvoir un maximum se contenter du raspberry en lui-même, afin d'avoir un minimum de pins inutilisée et dans un soucis d'économie et de simplicité du nombre d'éléments constituant le projet. (oui, oui, la bonne excuse)
+
+
+## Etat de la simulation
