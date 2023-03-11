@@ -12,6 +12,7 @@
 
 ## Objectifs du projet:
 L'objectif principal de ce projet est la création d'un circuit imprimé permettant de mesurer et afficher une distance et de contrôler des leds en fonction de la distance mesurée, laquelle peut être modifiée grâce à une interface graphique. Ce projet sera réalisé à l'aide d'un microcontrôleur Raspberry pi pico programmé en micro python.
+Ce projet à également pour but d'évaluer les compétences en électronique pratique, électronique de programmation et organisation de groupe des différents membres.
 
 ## Répartition du travail:
 
