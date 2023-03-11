@@ -44,11 +44,13 @@ Les éléments à encore implémenter au code sont:
 La programmation du microcontroleur s'est faite en ayant comme objectif de pouvoir un maximum se contenter du raspberry en lui-même, afin d'avoir un minimum de pins inutilisée et dans un soucis d'économie et de simplicité du nombre d'éléments constituant le projet.
 
 
-## Etat de la simulation
+##  Etat de la simulation
 
 ![image](https://user-images.githubusercontent.com/93054207/224496357-7b08beee-a7be-4131-bdee-a9c133370f78.png)
 
-##Aperçu de l'interface graphique
+
+## Aperçu de l'interface graphique
+
 
 ![image](https://user-images.githubusercontent.com/93054207/224504478-8b42ee81-5cc6-4c21-9b5f-9af90e0961a0.png)
 
