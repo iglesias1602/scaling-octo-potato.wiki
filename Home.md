@@ -51,9 +51,10 @@ Les éléments à encore implémenter au code sont:
 
 * Le lien entre une interface graphique et le programme principal
 
--L'établissement du schéma électronique sur Eagle est en cours
+-L'établissement du schéma électronique sur Eagle est fait et le schéma brd aussi.
+
 ## Choix de l'électronique et programmation:
-La programmation du microcontroleur s'est faite en ayant comme objectif de pouvoir un maximum se contenter du raspberry en lui-même, afin d'avoir un minimum de pins inutilisée et dans un soucis d'économie et de simplicité du nombre d'éléments constituant le projet.
+La programmation du microcontrôleur s'est faite en ayant comme objectif de pouvoir se contenter un maximum du raspberry en lui-même, afin d'avoir un minimum de pins inutilisée et dans un soucis d'économie et de simplicité du nombre d'éléments électroniques constituant le projet.
 
 
 ##  Etat de la simulation
