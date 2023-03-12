@@ -22,7 +22,7 @@ Carlos et Lucas se sont concentré sur la programmation, afin de déterminer l'u
 Antoine, Désiré et Simon se sont occupés des différents schémas.
 
 ## Schéma dans Eagle:
-TBA
+![shéma](https://i.imgur.com/H1v6wTZ.png)
 ## Etat d'avancement du projet:
 
 La simulation et la programmation démontrent le minimum requis pour le fonctionnement de base du projet, comprenant:
