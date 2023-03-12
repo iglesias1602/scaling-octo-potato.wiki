@@ -19,7 +19,7 @@ Ce projet à également pour but d'évaluer les compétences en électronique pr
 
 Carlos et Lucas se sont concentré sur la programmation, afin de déterminer l'utilité d'électronique supplémentaire au microcontrôleur.
 
-Antoine, Désiré et Simon se sont occupés des différents schémas.
+Antoine, Désiré et Simon se sont occupés des différents schémas ainsi que de compléter le wiki/rapport.
 
 ## Schéma dans Eagle:
 ![shéma](https://i.imgur.com/H1v6wTZ.png)
