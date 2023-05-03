@@ -30,7 +30,7 @@ La simulation et la programmation démontrent le minimum requis pour le fonction
 * -La mesure d'une distance grâce au senseur de distance HC-SR04
 
 * -L'utilisation de cette distance par le programme et son affichage sur deux afficheurs 7 segments. Le comportement des afficheur en fonction du nombre mesuré est également implémenté:
-  * Seul un seul afficheur s'allume si le nombre est plus petit que 10 cm
+  * ~~Seul un seul afficheur s'allume si le nombre est plus petit que 10 cm~~
   * Dans le cas d'une mesure supérieure à 100 cm, le nombre des dizaines s'affiche sur le deuxième afficheur et les centaines s'affiche sur le premier avec le dot point de l'afficheur.
 
 * -Le contrôle de deux leds en fonction de la distance mesurée
@@ -69,3 +69,5 @@ La programmation du microcontrôleur s'est faite en ayant comme objectif de pouv
 
 ![gif](https://user-images.githubusercontent.com/92795126/219708763-d95c829b-2dfa-490d-b9af-1fa8079ecec7.gif)
 
+
+***
